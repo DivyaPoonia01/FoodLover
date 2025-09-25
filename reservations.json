@@ -1,0 +1,52 @@
+[
+  {
+    "id": 2,
+    "name": "divya",
+    "email": "divya0243.be23@chitkara.edu.in",
+    "phone": "08307444030",
+    "numberOfGuests": "7",
+    "reservationDate": "2025-05-02",
+    "message": "no",
+    "timestamp": "2025-04-14T12:49:58.861Z"
+  },
+  {
+    "id": 3,
+    "name": "John Doe Updated",
+    "email": "abhi@g.com",
+    "phone": "1234567890",
+    "numberOfGuests": "6",
+    "reservationDate": "2025-04-17",
+    "message": "no",
+    "timestamp": "2025-04-14T12:52:12.335Z"
+  },
+  {
+    "id": 4,
+    "name": "bhavya",
+    "email": "bhrat@gmail.com",
+    "phone": "08307444030",
+    "numberOfGuests": "5",
+    "reservationDate": "2025-04-17",
+    "message": "no",
+    "timestamp": "2025-04-15T11:12:45.031Z"
+  },
+  {
+    "id": 4,
+    "name": "bhavya",
+    "email": "bhrat@gmail.com",
+    "phone": "08307444030",
+    "numberOfGuests": "5",
+    "reservationDate": "2025-04-17",
+    "message": "no",
+    "timestamp": "2025-04-15T11:12:45.031Z"
+  },
+  {
+    "id": 5,
+    "name": "seller",
+    "email": "seller@gmail.com",
+    "phone": "08307444030",
+    "numberOfGuests": "12345678",
+    "reservationDate": "2025-05-01",
+    "message": "no",
+    "timestamp": "2025-04-15T11:19:09.929Z"
+  }
+]

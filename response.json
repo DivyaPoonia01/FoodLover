@@ -1,0 +1,20 @@
+[
+  {
+    "contactId": 4,
+    "email": "cr@gmail.com",
+    "response": "Thank you for contacting us. We will get back to you shortly.",
+    "timestamp": "2025-04-14T08:13:05.169Z"
+  },
+  {
+    "contactId": 1,
+    "email": "div@gmail.com",
+    "response": "ok",
+    "timestamp": "2025-04-14T08:26:39.277Z"
+  },
+  {
+    "contactId": 10,
+    "email": "seller@gmail.com",
+    "response": "well solve it",
+    "timestamp": "2025-04-15T07:50:26.289Z"
+  }
+]

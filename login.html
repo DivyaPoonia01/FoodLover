@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login & Registration</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+   
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+            height: 100vh;
+            background: linear-gradient(135deg, #6a11cb, #2575fc);
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            perspective: 1000px;
+        }
+
+        /* Background particle animation */
+        @keyframes moveParticles {
+            0% {
+                transform: translateY(0);
+            }
+            100% {
+                transform: translateY(-1000px);
+            }
+        }
+
+        #particles {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            z-index: 1;
+            overflow: hidden;
+            pointer-events: none;
+        }
+
+        .particle {
+            position: absolute;
+            width: 5px;
+            height: 5px;
+            background-color: rgba(255, 255, 255, 0.5);
+            border-radius: 50%;
+            animation: moveParticles 10s linear infinite;
+        }
+
+        /* Simulating depth with particle size and speed */
+        .particle:nth-child(odd) {
+            width: 3px;
+            height: 3px;
+            animation-duration: 12s;
+            opacity: 0.3;
+        }
+        .particle:nth-child(even) {
+            width: 8px;
+            height: 8px;
+            animation-duration: 8s;
+        }
+
+        /* Center Container */
+        .container {
+            z-index: 10;
+            width: 400px;
+            padding: 40px;
+            border-radius: 20px;
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(15px);
+            box-shadow: 0 8px 32px rgba(31, 38, 135, 0.37);
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: relative;
+            transition: transform 0.8s ease-in-out;
+        }
+
+        /* Rotation Animation */
+        @keyframes rotateContainer {
+            0% {
+                transform: rotateY(0deg);
+            }
+            100% {
+                transform: rotateY(360deg);
+            }
+        }
+
+        /* Headings and Text */
+        h2 {
+            font-size: 32px;
+            margin-bottom: 30px;
+            color: #fff;
+            font-weight: 600;
+        }
+
+        p {
+            margin-top: 20px;
+            font-size: 14px;
+            color: #ddd;
+        }
+
+        a {
+            color: #fff;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        /* Input fields */
+        .input-group {
+            position: relative;
+            width: 100%;
+            margin-bottom: 20px;
+        }
+
+        input {
+            width: 85%;
+            padding: 15px;
+            border: none;
+            border-radius: 30px;
+            background: rgba(255, 255, 255, 0.1);
+            color: white;
+            font-size: 16px;
+            transition: all 0.3s ease;
+            /* backdrop-filter: blur(10px); */
+            box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        input::placeholder {
+            color: #aaa;
+        }
+
+        input:focus {
+            background: rgba(255, 255, 255, 0.2);
+            outline: none;
+            box-shadow: 0 0 15px rgba(255, 255, 255, 0.5);
+        }
+
+        .input-group i {
+            position: absolute;
+            top: 50%;
+            left: 15px;
+            transform: translateY(-50%);
+            color: white;
+        }
+
+        input {
+            padding-left: 45px;
+        
+        }
+
+
+        select {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 30px;
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    font-size: 16px;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    padding-left: 45px;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+select:focus {
+    background: rgba(255, 255, 255, 0.2);
+    outline: none;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.5);
+}
+
+select option {
+    background-color: rgba(40, 40, 40, 0.9);
+    color: white;
+}
+        /* Buttons */
+        button {
+            width: 100%;
+            padding: 15px;
+            margin-top: 10px;
+            border-radius: 30px;
+            background: linear-gradient(135deg, #6a11cb, #2575fc);
+            color: white;
+            font-size: 18px;
+            font-weight: 600;
+            border: none;
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+        }
+
+        button:hover {
+            background: linear-gradient(135deg, #2575fc, #6a11cb);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        /* Error message */
+        #loginErrorMessage, #registerErrorMessage {
+            color: red;
+            margin-top: 10px;
+            font-size: 14px;
+        }
+
+        @keyframes shake {
+            0%, 100% {
+                transform: translateX(0);
+            }
+            20%, 60% {
+                transform: translateX(-10px);
+            }
+            40%, 80% {
+                transform: translateX(10px);
+            }
+        }
+
+        .shake {
+            animation: shake 0.5s;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+
+      
+    </style>
+</head>
+<body>
+
+    <div id="particles"></div>
+
+    <div class="container" id="loginForm">
+        <h2>Login</h2>
+        <div class="input-group">
+            <i class="fas fa-user"></i>
+            
+            <input type="text" id="loginUsername" placeholder="Username" required >
+        </div>
+        <div class="input-group">
+            <i class="fas fa-lock"></i>
+            <input type="password" id="loginPassword" placeholder="Password" required>
+        </div>
+        <button onclick="login()">Login</button>
+        <p id="loginErrorMessage"></p>
+        <p>Don't have an account? <a href="#" onclick="showRegisterForm()">Register here</a></p>
+    </div>
+
+    <div class="container hidden" id="registerForm">
+        <h2>Register</h2>
+        <div class="input-group">
+            <i class="fas fa-user"></i>
+            <input type="text" id="registerUsername" placeholder="Username" required>
+        </div>
+        <div class="input-group">
+            <i class="fas fa-lock"></i>
+            <input type="password" id="registerPassword" placeholder="Password" required>
+        </div>
+        
+
+
+        <div class="input-group">
+            <i class="fas fa-user-tag"></i>
+            <select id="registerRole" required>
+                <option value="" disabled selected>Select Role</option>
+                <option value="Admin">Admin</option>
+                <option value="Registered User">Registered User</option>
+                <option value="Editor">Editor</option>
+                <option value="Seller">Seller</option>
+                <option value="Customer">Customer</option>
+                <option value="Support">Support</option>
+            </select>
+        </div>
+        
+        
+
+
+        <div class="input-group">
+            <i class="fas fa-birthday-cake"></i>
+            <input type="number" id="registerAge" placeholder="Age" required>
+        </div>
+        <div class="input-group">
+            <i class="fas fa-phone"></i>
+            <input type="text" id="registerMobile" placeholder="Mobile Number" required>
+        </div>
+        <div class="input-group">
+            <i class="fas fa-envelope"></i>
+            <input type="email" id="registerEmail" placeholder="Email Address" required>
+        </div>
+        <button onclick="register()" type="submit">Register</button>
+        <p id="registerErrorMessage"></p>
+        <p>Already have an account? <a href="#" onclick="showLoginForm()">Login here</a></p>
+    </div>
+
+    <div id="response-message"></div>
+
+
+
+    <script>
+        document.getElementById("registerForm").addEventListener("submit", function(event) {
+      event.preventDefault(); 
+      const name = document.getElementById("registerUname").value;
+      const age = document.getElementById("registerAge").value;
+      const role=document.getElementById("registerRole").value;
+      const email = document.getElementById("registerEmail").value;
+      const password = document.getElementById("registerPassword").value;
+      const phone = document.getElementById("registerMobile").value;
+     
+      const formData = {
+        name: name,
+        age : age,
+        role:role,
+        email: email,
+        password: password,
+        phone : phone
+      };
+
+      
+      fetch('http://localhost:3000/register_user', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify(formData)
+      })
+      .then(response => response.json())
+      .then(data => {
+       console.log(data)
+        document.getElementById("response-message").innerText = data.message;
+      })
+      .catch(error => {
+        console.log(error.message)
+    });
+    });
+
+
+
+
+    // Generate random particles
+for (let i = 0; i < 100; i++) {
+    let particle = document.createElement('div');
+    particle.classList.add('particle');
+    particle.style.left = `${Math.random() * 100}%`;
+    particle.style.top = `${Math.random() * 100}%`;
+    particle.style.animationDuration = `${10 + Math.random() * 10}s`;
+    document.getElementById('particles').appendChild(particle);
+}
+
+function shakeInputs() {
+    const usernameInput = document.getElementById('loginUsername');
+    const passwordInput = document.getElementById('loginPassword');
+    usernameInput.classList.add('shake');
+    passwordInput.classList.add('shake');
+    setTimeout(() => {
+        usernameInput.classList.remove('shake');
+        passwordInput.classList.remove('shake');
+    }, 500);
+}
+
+function clearInputs() {
+    document.getElementById('loginUsername').value = '';
+    document.getElementById('loginPassword').value = '';
+}
+
+
+
+
+function login() {
+    const username = document.getElementById('loginUsername').value;
+    const password = document.getElementById('loginPassword').value;
+
+    const loginData = {
+        username: username,
+        password: password
+    };
+
+    fetch('http://localhost:3000/login_user', {
+        method: 'POST',
+        headers: {
+            'Content-Type': 'application/json',
+            // 'user-id': userId  // Pass the stored user ID in the headers
+        },
+        body: JSON.stringify(loginData)  // Send login data as JSON
+    })
+    .then(response => response.json())
+    .then(data => {
+        if (data.message === 'Login successful') {
+            localStorage.setItem('loggedInUser', data.username);
+            localStorage.setItem('userRole', data.role);
+
+            document.getElementById('loginForm').style.animation = "rotateContainer 0.8s ease-in-out";
+            
+            setTimeout(() => {
+                // window.location.href = 'index.html'; 
+                if (data.role === 'Admin') {
+                window.location.href = 'admin.html';  // Redirect to admin dashboard
+            }
+            else if(data.role === 'Support'){
+                window.location.href = 'support.html';  // Redirect to admin dashboard
+            } 
+           
+            else {
+                window.location.href = 'index.html';  // Redirect to the regular user page
+            }
+                
+            }, 800); 
+        } else {
+            document.getElementById('loginErrorMessage').innerText = data.message;
+            shakeInputs();  
+            clearInputs(); 
+        }
+    })
+    .catch(error => {
+        console.log('Error:', error);  
+    });
+}
+
+
+
+function register() {
+    const username = document.getElementById('registerUsername').value;
+    const password = document.getElementById('registerPassword').value;
+    const role = document.getElementById('registerRole').value;
+    const age = document.getElementById('registerAge').value;
+    const mobile = document.getElementById('registerMobile').value;
+    const email = document.getElementById('registerEmail').value;
+
+
+    const formData = {
+        name: username,
+        password: password,
+        role:role,
+        age: age,
+        phone: mobile,
+        email: email  
+    };
+    console.log(formData);
+
+    
+    fetch('http://localhost:3000/register_user', {
+        method: 'POST',
+        headers: {
+            'Content-Type': 'application/json'
+        },
+        body: JSON.stringify(formData)  // Send the data as JSON
+    })
+    .then(response => response.json())
+    .then(data => {
+        console.log(data);  // This will log the response from the backend (success message)
+        alert(data.message);  // You can display a success message
+        showLoginForm();  // Redirect to the login form after successful registration
+    })
+    .catch(error => {
+        console.log('Error:', error);  // Handle any errors during the fetch
+    });
+}
+
+
+
+function showRegisterForm() {
+    document.getElementById('loginForm').classList.add('hidden');
+    document.getElementById('registerForm').classList.remove('hidden');
+}
+
+function showLoginForm() {
+    document.getElementById('loginForm').classList.remove('hidden');
+    document.getElementById('registerForm').classList.add('hidden');
+}
+
+
+
+    </script>
+</body>
+</html>

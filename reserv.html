@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodLover Reservation</title>
+    <link rel="stylesheet" href="reserv.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900&amp;display=swap" rel="stylesheet">
+</head>
+<body>
+    <section class="reservation-section">
+        <div class="contact-info">
+            <h6 id="contactus" style="margin-top: 6px; font-size:19;margin-left: -16px;">CONTACT US</h6>
+            <h2 id="bio" style="font-size: 29px; margin-top: -4px; margin-left: 25px;">Here You Can Make A Reservation Or Just Walkin to our cafe...</h2>
+            <p style="margin-left: 25px; font-size: 18px;">"At FoodLover, we strive to provide an exceptional dining experience for all our guests. Whether you prefer to make a reservation or drop by for a spontaneous visit, our friendly staff is here to accommodate your needs. Enjoy our cozy ambiance and delicious menu offerings."</p>
+            <div class="contact-box">
+                <div class="phone">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoScq2FQjA3nPwPpaKdyXhxphjZFlrjatvm4bs3gBF2Mx5eHYw" id="phone">
+                    <h4>Phone Numbers</h4>
+                    <p>+1-800-123-4567</p>
+                    <p>+1-800-987-6543</p>
+                </div>
+                <div class="email">
+                    <img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTulrKS_8sy97SrxSHvJBW3C5uZjshBA8dwf1l7w20phFg6OePC" id="email">
+                    <h3>Emails</h3>
+                    <p>hello@company.com</p>
+                    <p>info@company.com</p>
+                </div>
+            </div>
+        </div>
+        <div class="reservation-form">
+            
+            <form id="reservationForm">
+                <h4 id="tableReservation">Table Reservation</h4>
+                <input type="text" id="name" placeholder="Your Name*" required>
+                <input type="email" id="email" placeholder="Your Email Address">
+                <input type="text" id="phone" placeholder="Phone Number*" required>
+                <input type="number" id="guests" placeholder="Number Of Guests">
+                <input type="date" id="date" placeholder="dd/mm/yyyy">
+                <input type="time" id="time" required>
+    <select id="table" required>
+        <option value="">Select Table</option>
+        <option value="1">Table 1</option>
+        <option value="2">Table 2</option>
+        <option value="3">Table 3</option>
+        <option value="4">Table 4</option>
+    </select>
+                <textarea id="message" placeholder="Message"></textarea>
+                <button type="submit">Make A Reservation</button>
+            </form>
+        </div>
+    </section>
+<script src="reserv.js"></script>
+</body>
+</html>
+
+

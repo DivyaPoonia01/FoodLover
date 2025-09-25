@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Food Lover-One stop for your cravings</title>
+  <link rel="icon" type="image/x-icon"
+    href="https://w7.pngwing.com/pngs/664/210/png-transparent-uber-eats-muncheez-delivery-online-food-ordering-food-delivery-food-logo-uber-eats-thumbnail.png">
+  <link rel="stylesheet" href="style.css" />
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous"> 
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.10.0/font/bootstrap-icons.min.css">
+        
+    <link rel="stylesheet" href="team.css">
+    <link rel="stylesheet" href="footer.css">
+    <link rel="stylesheet" href="map.css">
+</head>
+
+<body>
+  <div class="menu">
+    <nav>
+      <input type="checkbox" id="check" />
+      <label for="check" class="checkbtn">
+        <ion-icon name="grid-outline"></ion-icon>
+      </label>
+      <img
+        src="https://w7.pngwing.com/pngs/664/210/png-transparent-uber-eats-muncheez-delivery-online-food-ordering-food-delivery-food-logo-uber-eats-thumbnail.png"
+        width="70px">
+      <label class="logo">FoodLover</label>
+
+      <ul>
+        <li><a href="#hero-section" class="active">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="reserv.html">Reservations</a></li>
+        <li><a href="#testimonial">Reviews</a></li>
+        <li><a href="#our-team">Our Team</a></li>
+        <li><a href="http://localhost:3000/">Blog</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <!-- <li><a href="#app">Download App</a></li> -->
+        <li class="cart-icon">
+          <a href="cart.html" id="cart-link">
+            <ion-icon name="cart-outline"></ion-icon>
+             <span id="cart-count">0</span> <!-- Cart icon -->
+          </a>
+
+        <li>
+          <a href="login.html" style="background-color: #fe5722; 
+          color: white; 
+          border: none; 
+          border-radius: 23px;
+          padding: 10px 20px; 
+          text-decoration: none; 
+          transition: background-color 0.3s ease; ">Login</a>
+     </li>
+</ul>
+    </nav>
+  </div>
+
+  <div class="section flex" id="hero-section">
+    <div class="text">
+      <h1 class="primary">
+        It's Not Just Food, <br>
+        It's an Experience!
+      </h1>
+      <p class="tertiary">
+        Our menu is a symphony of flavors—each dish composed with care. From the delicate truffle risotto to the robust
+        braised short ribs, every plate tells a story. Our sommelier curates a wine list that whispers of vineyards
+        bathed in golden sunsets.
+      </p>
+      <a href="#menu" class="btn" style="background-color: #fe5722;
+      color: white; border: none; padding: 10px 22px; border-radius: 25px; text-decoration: none; transition: background-color 0.3s ease; display: inline-block; font-size: 22px;">Explore Menu</a>
+    </div>
+    <div class="visual">
+      <img src="https://raw.githubusercontent.com/programmercloud/foodlover/main/img/home-banner.png" alt="" />
+    </div>
+  </div>
+  <div class="section" id="how-it-works">
+    <h2 class="secondary">How It Works</h2>
+
+    <div class="container flex">
+      <div class="box">
+        <h3>Easy Order</h3>
+        <ion-icon name="timer-outline"></ion-icon>
+        <p>
+          FoodLover will benefit you with the simplest order. Just check the menu, tell us and there you go!
+        </p>
+      </div>
+
+      <div class="box active">
+        <h3>Best Quality</h3>
+        <ion-icon name="trophy-outline"></ion-icon>
+        <p>
+          FoodLover will provide you the best quality of food. Quality-check ingredients is what we guarantee to you!
+        </p>
+      </div>
+
+      <div class="box">
+        <h3>Fast Delivery</h3>
+        <ion-icon name="checkmark-done-circle-outline"></ion-icon>
+        <p>
+          We provide the fastest service to your cravings. We are just a click away!
+        </p>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="section menuimg" id="about">
+    <div class="container flex">
+      <div class="visual">
+        <img src="https://raw.githubusercontent.com/programmercloud/foodlover/main/img/about.png" alt="" />
+      </div>
+      <div class="text">
+        <div class="secondary" style="color: #fe5722;">About Our Restaurant</div>
+        <h2 class="primary" style="color: white;">150+</h2>
+
+        <h3 class="tertiary" style="color:white">Our Delicious Food</h3>
+
+        <p style="color: white;">
+          We’re more than a restaurant; we’re a community. Our values are etched into our menu: respect for ingredients,
+          kindness to guests, and a commitment to sustainability.
+          Whether it’s sourcing local produce or minimizing food waste, we believe in leaving a positive footprint.
+          Because good food should nourish not just bodies, but also the Earth.
+        </p>
+
+        <a href="blog.html" class="btn" style="color: white; border: none; padding: 10px 22px; border-radius: 25px; text-decoration: none; transition: background-color 0.3s ease; display: inline-block; font-size: 22px; background-color: #fe5722;" >Explore Menu</a>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="section"  id="menu">
+    <div class="container">
+      <ul class="category">
+        <li class="active">All</li>
+        <li>Manchurian</li>
+        <li>Coffee</li>
+        <li>Pizza</li>
+        <li>Burger</li>
+        <li>Salad</li>
+      </ul>
+
+      <div class="container" id="mymenu">
+        <div class="restaurant-menu">
+          <div class="menu-item" id="item1">
+            <img
+              src="https://media.istockphoto.com/id/183035736/photo/pizza-with-a-stuffed-crust.jpg?s=612x612&w=0&k=20&c=6OvEGwPfHXD17EYMOM1BD70OdSWaKBzLd3jdgB3wXO8="
+              alt="Pizza" />
+            <div class="title"><b>|Farmhouse Pizza|</b></div>
+            <div class="order flex">
+              <div class="price">Rs. 550.00</div>
+              <a href="#mymenu" class="btn btn-menu" onclick="addToCart('Farmhouse Pizza', 550.00 , 'pizza1')">Order Now</a>
+            </div>
+          </div>
+          <div class="menu-item" id="item2">
+            <img
+              src="https://st2.depositphotos.com/1000605/8566/i/450/depositphotos_85663928-stock-photo-beef-kebab.jpg"
+              alt="Seekh Kabab" />
+
+            <div class="title"><b>|Seekh Kabab|</b></div>
+            <div class="order flex">
+              <div class="price">Rs. 300.00</div>
+              <a href="#mymenu" class="btn btn-menu" onclick="addToCart('Seekh kabab', 300.00, 'pizza2')">Order Now</a>
+            </div>
+          </div>
+          <div class="menu-item" id="item3"> 
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrldnTAlAED4CJna3xmReKPv7ERx1NRaj00Q&s"
+              alt="Cold Coffee" />
+
+            <div class="title"><b>|Supreme Cold Coffee|</b></div>
+            <div class="order flex">
+              <div class="price">Rs. 95.00</div>
+              <a href="#mymenu" class="btn btn-menu" onclick="addToCart('Supreme Cold coffee', 95.00, 'pizza3')">Order Now</a>
+            </div>
+          </div>
+
+          <div class="menu-item" id="item4">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyDcH_MxdsTsK6KMVon-Ybfa2WiT-R70ZjWw&s"
+              alt="Burger" />
+
+            <div class="title"><b>|Delightful Burger|</b></div>
+            <div class="order flex">
+              <div class="price">RS. 125.00</div>
+              <a href="#mymenu" class="btn btn-menu" onclick="addToCart('Delightful Burger', 125.00, 'pizza4')">Order Now</a>
+            </div>
+          </div>
+
+          <div class="menu-item" id="item5">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSUxh8NPMe3Q5TkjC1fvLMXd3x2TFC_qrARQ&s"
+              alt="Manchurian" />
+            <div class="title"><b>|Manchurian|</b></div>
+            <div class="order flex">
+              <div class="price">Rs. 200.00</div>
+              <a href="#mymenu" class="btn btn-menu" onclick="addToCart('Manchurian', 200.00, 'pizza5')">Order Now</a>
+            </div>
+          </div>
+
+          <div class="menu-item" id="item6">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5_I9XGRvjlm98mbRWc88Yqfz5aMjk5nPWfg&s"
+              alt="Salad" />
+
+            <div class="title"><b>|Healthy Salad|</b></div>
+
+            <div class="order flex">
+              <div class="price">Rs. 100.00</div>
+              <a href="#mymenu" class="btn btn-menu" onclick="addToCart('Healthy Salad', 100.00, 'pizza6')">Order Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="section" id="testimonial">
+    <div class="container flex">
+      <div class="text">
+        <h2 class="secondary">What people say about FoodLover</h2>
+        <p>
+          A perfect vegetarian dining place for friends, family, and kids.I appreciate the aromatic and delicious food
+          at reasonable prices. Daawat focuses on customer satisfaction, believing that great taste need not come with
+          hefty price tags. Your restaurant has left taste buds happily entertained!
+        </p>
+        <div class="user flex">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRimLOawqgOXtBqcmva0oIRcY8QM56D-jwLoQ&s"
+            alt="Ranveer Brar" />
+
+          <div class="name">
+            <div class="title">Ranveer Brar</div>
+            <div class="location">Punjab,India</div>
+          </div>
+        </div>
+      </div>
+      <div class="visual">
+        <img src="https://raw.githubusercontent.com/programmercloud/foodlover/main/img/testimonial.png" alt="" />
+      </div>
+    </div>
+  </div>
+
+
+          <section id="our-team" class="team-section">
+            <div class="container">
+                <center> <h2 class="secondary" style="font-weight: 700px; font-size: 52px; color: #fe5722; "><b>Our Team</b></h2> </center>
+                <div class="row">
+
+          
+                    <div class="  col-lg-3 col-md-4 col-sm-6 col-12">
+                        <div class="team-card">
+                            <img src="https://i.pinimg.com/originals/d2/35/47/d2354797cfb995122e8bf0248cb1fd76.png" alt="Chef 1">
+                            <h3>Chef John Doe</h3>
+                            <h4>Head Chef</h4>
+                           <b> <p>With over 20 years of experience,John Doe brings unparalleled expertise in creating gourmet dishes that delight guests.</p></b>
+                        </div>
+                    </div>
+
+
+            
+                    <div class=" col-lg-3 col-md-4 col-sm-6 col-12">
+                        <div class="team-card">
+                            <img src="https://media.istockphoto.com/id/1389857295/photo/african-american-woman-bakers-looking-at-camera-chef-baker-in-a-chef-dress-and-hat-cooking.jpg?s=612x612&w=0&k=20&c=a6DaEjGakfhEykibC5LA1eknE7752wpQQdUUt9VjhRc=" alt="Chef 2">
+                            <h3>Chef Jane Smith</h3>
+                            <h4>Sous Chef</h4>
+                           <b> <p>Jane Smith, our talented Sous Chef, is known for her creative flair and passion for baking. Her skill, adding a special touch to our menu.</p></b>
+                        </div>
+                    </div>
+
+
+      
+                    <div class=" col-lg-3 col-md-4 col-sm-6 col-12">
+                        <div class="team-card">
+                            <img src="https://media.istockphoto.com/id/1300835557/photo/smiling-male-cook-on-gray-background.jpg?s=612x612&w=0&k=20&c=3ie8X4mxTkPmgVXqlNIZxE2yyaxVb5R0H-5hnTCzLgI=" alt="Chef 3">
+                            <h3>Chef Michael Brown</h3>
+                            <h4>Pâtissier</h4>
+                            <b><p>Michael Brown specializes in crafting exquisite pastries and desserts , resulting in delightful and visually stunning creations that are a feast for the senses.</p></b>
+                        </div>
+                    </div>
+
+        
+                    <div class=" col-lg-3 col-md-4 col-sm-6 col-12">
+                        <div class="team-card">
+                            <img src="https://www.shutterstock.com/image-photo/excited-man-chef-cook-wearing-600nw-1244059981.jpg" alt="Chef 4">
+                            <h3>Chef Emily Davis</h3>
+                            <h4>Kitchen Manager</h4>
+                           <b> <p>As the Kitchen Manager, Chef Emily Davis oversees the daily operations of our kitchen. Her dedication to quality and efficiency is unmatched.</p></b>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+
+  <div class="section" id="faq">
+    <h2 class="secondary">Frequently Asked Questions</h2>
+
+    <div class="faq">
+      <details>
+        <summary>I got wrong food what shoud I do?</summary>
+        <div class="content">
+          <p>
+            Is it the dish you ordered? Or did you accidentally stumble into an alternate food dimension? If it’s
+            clearly not what you asked for,a gentle wave will suffice.
+            Say something like, “Excuse me, I believe there might be a mix-up. I ordered the Margherita pizza, but this
+            seems to be a mushroom-jalapeño-pineapple creation from another universe.”
+          </p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Do you take reservations?</summary>
+        <div class="content">
+          <p>
+            Yes, we do! You can reserve a table through our website or by calling us directly.
+          </p>
+        </div>
+      </details>
+      <details>
+        <summary>Do you have vegetarian/vegan/gluten-free options?</summary>
+        <div class="content">
+          <p>
+            Certainly! Our menu caters to various dietary preferences. Just let your server know, and they’ll guide you.
+          </p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Can you accommodate large groups?”
+        </summary>
+        <div class="content">
+          <p>
+            Absolutely! We have private dining areas for special occasions.
+          </p>
+        </div>
+      </details>
+    </div>
+  </div>
+
+
+
+  <section id="contact" class="contact-section">
+    <div class="contact-container">
+       
+        <div class="map">
+             <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14337554.311316332!2d57.846586649999985!3d28.67829320000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfbdd87c5ae59%3A0x7f7bad9357faca33!2sThe%20Food%20Lovers!5e0!3m2!1sen!2sin!4v1729233744997!5m2!1sen!2sin" width="700px" height="475px" style="border:2px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      
+        <div class="contact-form">
+           <b> <h1 style="font-family: 'Times New Roman', Times, serif; font-weight: 1200px; color:  #fe5722;">Contact Us</h1></b>
+            <form id="contactForm">
+                <div class="form-group">
+                    <input type="text" class="form-control" id="name" placeholder="Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" class="form-control" id="email" placeholder="Email" required>
+                </div>
+                <div class="form-group">
+                    <input type="text" class="form-control" id="address" placeholder="Address" required>
+                </div>
+                <div class="form-group">
+                    <textarea class="form-control" id="message" rows="4" placeholder="Write your message here" required></textarea>
+                </div>
+                <center><button type="submit" class="btn-submit">Submit</button></center>
+            </form>
+        </div>
+    </div>
+</section>
+
+
+
+  <div class="section" id="app">
+    <div class="container flex">
+      <div class="visual">
+        <img src="https://raw.githubusercontent.com/programmercloud/foodlover/main/img/app.png" alt="" />
+      </div>
+
+      <div class="text">
+        <h2 class="secondary">Download The FoodLover App</h2>
+
+        <div class="download flex">
+          <div class="app-store">
+            <ion-icon name="logo-google-playstore"></ion-icon>
+            <a href="https://play.google.com/store/games?device=windows&utm_source=apac_med&hl=en-IN&utm_medium=hasem&utm_content=Jul3124&utm_campaign=Evergreen&pcampaignid=MKT-EDR-apac-in-1707570-med-hasem-py-Evergreen-Jul3124-Text_Search_BKWS-BKWS%7CONSEM_kwid_43700080171622144_creativeid_694609712106_device_c&gad_source=1&gclid=CjwKCAjwodC2BhAHEiwAE67hJK7GhEMNieRze4ytBd2EtwhvtErMNNdn-vIE7MJsZVbeA0_PvLZy5hoCIGYQAvD_BwE&gclsrc=aw.ds"
+              style="text-decoration:none; color:white;" target="_blank">
+              GET IT ON <br>
+              <span>Google Play</span>
+            </a>
+          </div>
+
+          <div class="app-store">
+            <ion-icon name="logo-apple"></ion-icon>
+            <a href="https://play.google.com/store/games?device=windows&utm_source=apac_med&hl=en-IN&utm_medium=hasem&utm_content=Jul3124&utm_campaign=Evergreen&pcampaignid=MKT-EDR-apac-in-1707570-med-hasem-py-Evergreen-Jul3124-Text_Search_BKWS-BKWS%7CONSEM_kwid_43700080171622144_creativeid_694609712106_device_c&gad_source=1&gclid=CjwKCAjwodC2BhAHEiwAE67hJK7GhEMNieRze4ytBd2EtwhvtErMNNdn-vIE7MJsZVbeA0_PvLZy5hoCIGYQAvD_BwE&gclsrc=aw.ds"
+              style="text-decoration:none; color:white;" target="_blank">
+              Download on the <br>
+              <span>App Store</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+        <footer class="footer">
+          <div class="container">
+              <div class="row">
+        
+                  <div class="col-md-2">
+                      <h3>Location</h3>
+                      <p>USA</p>
+                      <p>UK</p>
+                      <p>Canada</p>
+                      <p>Australia</p>
+                      <p>India</p>
+                  </div>
+  
+    
+                  <div class="col-md-2">
+                      <h3>Quick Links</h3>
+                      <p><a href="#hero-section">Home</a></p>
+                      <p><a href="#menu">Menu</a></p>
+                      <p><a href="reservation.html">Reservation</a></p>
+                      <p><a href="#app">Download</a></p>
+                  </div>
+
+              <div class="col-md-2">
+                  <h3>Contact</h3>
+                  <p>+94 12 3456 789</p>
+                  <p>+94 25 5568 456</p>
+                  <p><a href="mailto:foodshop123@gmail.com">foodshop123@gmail.com</a></p>
+                  <p><a href="mailto:olivia@gmail.com">foodlover@gmail.com</a></p>
+              </div>
+
+
+      
+              <div class="col-md-2">
+                  <h3>Our Services</h3>
+                  <p>Fast Delivery</p>
+                  <p>Easy Payments</p>
+                  <p>24/7 Service</p>
+              </div>
+              <div class="col-md-2">
+                  <h3>Follow Us</h3>
+                  <div class="social-icons">
+                      <a href="https://www.instagram.com/olivia_restaurante?igsh=emoxaWxnOHo1ZnZs" target="_blank" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                      <a href="https://www.linkedin.com/company/olivia-restaurant" target="_blank" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                  </div>
+              </div>
+          </div>
+          <div class="row">
+    
+          </div>
+  
+          <div class="copyright">
+              <p>&copy; 2024 FOODLOVER. All rights reserved.</p>
+          </div>
+  
+      </div>
+  </footer>
+</script>
+
+  <script type="module" src="https://cdn.jsdelivr.net/npm/@ionic/core/dist/ionic/ionic.esm.js"></script>
+
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script> 
+
+<!-- 
+
+   <script>
+    // Add item to cart
+    function addToCart(itemName, itemPrice, itemId) {
+        const item = {
+            name: itemName,
+            price: itemPrice,
+            id: itemId,
+        };
+
+        let cart = JSON.parse(localStorage.getItem("cart")) || [];
+        
+        // Add item to cart array
+        cart.push(item);
+
+        // Save updated cart to local storage
+        localStorage.setItem("cart", JSON.stringify(cart));
+
+        alert(itemName + " added to cart!");
+    }
+</script> -->
+
+
+<script>
+  // Add item to cart and send data to the backend
+  function addToCart(itemName, itemPrice, itemId) {
+      const item = {
+          name: itemName,
+          price: itemPrice,
+          id: itemId,
+          quantity: 1  // You can set a default quantity of 1
+      };
+
+      // Send the cart data to the server
+      fetch('http://localhost:3000/cart', {
+          method: 'POST',
+          headers: {
+              'Content-Type': 'application/json'
+          },
+          body: JSON.stringify(item)
+      })
+      .then(response => response.json())
+      .then(data => {
+          alert(itemName + " added to cart!");
+          updateCartCount();
+      })
+      .catch(error => {
+          console.error('Error:', error);
+      });
+  }
+
+  // Update cart count badge
+function updateCartCount() {
+    fetch('http://localhost:3000/cart')
+        .then(response => response.json())
+        .then(cart => {
+            const cartCountEl = document.getElementById("cart-count");
+            if (cart.length > 0) {
+                cartCountEl.textContent = cart.reduce((sum, item) => sum + item.quantity, 0); 
+                cartCountEl.style.display = "inline-block";
+            } else {
+                cartCountEl.style.display = "none"; 
+            }
+        })
+        .catch(err => console.error("Error fetching cart count:", err));
+}
+
+
+
+// Call updateCartCount once when page loads
+ window.onload = updateCartCount;
+
+
+</script>
+
+<script src="contacts.js"></script>
+
+  </body>
+</html>

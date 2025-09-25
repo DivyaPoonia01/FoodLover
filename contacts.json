@@ -1,0 +1,83 @@
+[
+  {
+    "id": 1,
+    "name": "divya",
+    "email": "div@gmail.com",
+    "address": "Sirsa",
+    "message": "none",
+    "timestamp": "2025-03-04T06:16:36.183Z"
+  },
+  {
+    "id": 3,
+    "name": "Chayansi",
+    "email": "cs@gmail.com",
+    "address": "Sirsa",
+    "message": "Hello",
+    "timestamp": "2025-03-04T06:23:16.389Z"
+  },
+  {
+    "id": 3,
+    "name": "Harsh",
+    "email": "h@gmail.com",
+    "address": "Sirsa",
+    "message": "nothing",
+    "timestamp": "2025-03-04T13:05:30.139Z"
+  },
+  {
+    "id": 4,
+    "name": "cr",
+    "email": "cr@gmail.com",
+    "address": "chandigarh",
+    "message": "no",
+    "timestamp": "2025-03-06T04:43:01.984Z"
+  },
+  {
+    "id": 6,
+    "name": "Bhavya",
+    "email": "bhavyasingla2605@gmail.com",
+    "address": "bhssdh",
+    "message": "dghg",
+    "timestamp": "2025-03-06T05:49:22.187Z"
+  },
+  {
+    "id": 7,
+    "name": "Bhavya",
+    "email": "bhavyasingla2605@gmail.com",
+    "address": "bhssdh",
+    "message": "dghg",
+    "timestamp": "2025-03-06T05:51:16.293Z"
+  },
+  {
+    "id": 7,
+    "name": "divya",
+    "email": "divya0243.be23@chitkara.edu.in",
+    "address": "sirsa",
+    "message": "i want seekh kabab is it available.",
+    "timestamp": "2025-04-14T06:56:36.743Z"
+  },
+  {
+    "id": 10,
+    "name": "sellers",
+    "email": "seller@gmail.com",
+    "address": "chd",
+    "message": "no",
+    "timestamp": "2025-04-14T13:10:26.177Z",
+    "phone": "1234567890"
+  },
+  {
+    "id": 9,
+    "name": "bhrat",
+    "email": "bhrat@gmail.com",
+    "address": "hima",
+    "message": "no",
+    "timestamp": "2025-04-15T10:57:39.626Z"
+  },
+  {
+    "id": 10,
+    "name": "seller",
+    "email": "seller@gmail.com",
+    "address": "sirsa",
+    "message": "no",
+    "timestamp": "2025-04-15T11:18:52.106Z"
+  }
+]

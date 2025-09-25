@@ -1,0 +1,122 @@
+.team-section {
+    padding: 60px 0;
+     background:white; 
+      background-image: url('https://www.italiannis.com.ph/frontend/img/bg-top-black.jpg');  
+     background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    overflow: hidden; 
+}
+
+.team-card {
+    text-align: center;
+    background-color: white;
+    border: 1px solid rgb(90, 90, 92);
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(14, 14, 14, 0.1);
+    height: 400px;
+    width: 320px;
+    transition: transform 0.3s ease-in-out; 
+}
+
+.team-card:hover {
+    transform: scale(1.05); 
+}
+
+.team-card img {
+    border-radius: 50%;
+    border-width: 5px;
+    border-color:rgb(175, 33, 33);
+    width: 160px;
+    height: 160px;
+    object-fit: cover;   
+}
+
+.team-card h3 {
+    margin-top: 15px;
+    font-size: 28px; 
+    font-weight: 900px;
+    margin-top: 10px;
+    color: #fe5722;  
+}
+
+.team-card h4 {
+        color: #3e4245;
+        font-size: 22px;
+        margin: 5px 0;     
+}
+
+.team-card p {
+        color: #151616;
+        font-size: 18px;
+        margin-top: 8px;
+        color: #fe5722;        
+}
+.our-team h2{
+    font-family: "Josefin Sans", sans-serif;
+}
+
+
+@media (max-width: 848px) {
+    .team-card {
+        margin-bottom: 20px;
+        margin-left:-20px;
+        width: auto;
+        overflow: hidden;
+
+    }
+
+    .team-card h3 {
+        font-size: 18px;
+    }
+
+    .team-card h4 {
+        font-size: 16px;
+    }
+
+    .team-card p {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 576px) {
+    .team-card {
+        margin-bottom: 20px;
+        margin-left: 10px; 
+        width: 85%;
+    }
+    .team-card h3 {
+        font-size: 15px;
+    }
+
+    .team-card h4 {
+        font-size: 20px;
+    }
+
+    .team-card p {
+        font-size: 16px;
+    }
+}
+
+@media (min-width: 846px) {
+    .team-card {
+        margin-bottom: 20px;
+        margin-left: 10px; 
+        width: 100%;
+        overflow: hidden;
+        
+        
+    }
+    .team-card h3 {
+        font-size: 20px;
+    }
+
+    .team-card h4 {
+        font-size: 20px;
+    }
+ .team-card p {
+        font-size: 16px;
+    }
+}

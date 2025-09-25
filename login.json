@@ -1,0 +1,195 @@
+[
+  {
+    "id": 14,
+    "name": "divya",
+    "age": "12",
+    "role": "Admin",
+    "email": "papa@gmail.com",
+    "password": "123",
+    "phone": "9876543210"
+  },
+  {
+    "id": 15,
+    "name": "hello",
+    "age": "18",
+    "role": "Seller",
+    "email": "see12@gmail.com",
+    "password": "12",
+    "phone": "1234567891"
+  },
+  {
+    "id": 17,
+    "name": "divya",
+    "age": "13",
+    "role": "Registered User",
+    "email": "harsh@gmail.com",
+    "password": "12",
+    "phone": "1234567876"
+  },
+  {
+    "id": 20,
+    "name": "hey",
+    "age": "21",
+    "role": "Registered User",
+    "email": "hey@g.com",
+    "password": "hey",
+    "phone": "9876543210"
+  },
+  {
+    "id": 21,
+    "name": "hy",
+    "age": "21",
+    "role": "Admin",
+    "email": "",
+    "password": "hy",
+    "phone": "1234567876"
+  },
+  {
+    "id": 22,
+    "name": "iam",
+    "age": "19",
+    "role": "Admin",
+    "email": "papa@gmail.com",
+    "password": "iam",
+    "phone": "1234567876",
+    "isActive": false
+  },
+  {
+    "id": 24,
+    "name": "new",
+    "age": "12",
+    "role": "Admin",
+    "email": "papa@gmail.com",
+    "password": "new",
+    "phone": "8302987030",
+    "isActive": true
+  },
+  {
+    "id": 27,
+    "name": "im",
+    "age": "65",
+    "role": "Admin",
+    "email": "kash@gmail.com",
+    "password": "im",
+    "phone": "8302987030",
+    "isActive": false
+  },
+  {
+    "id": 28,
+    "name": "harsh",
+    "age": "54",
+    "role": "Admin",
+    "email": "papa@gmail.com",
+    "password": "harsh",
+    "phone": "1234567891",
+    "isActive": false
+  },
+  {
+    "id": 30,
+    "name": "divya",
+    "age": "19",
+    "role": "Support",
+    "email": "papa@gmail.com",
+    "password": "1234",
+    "phone": "1234567891"
+  },
+  {
+    "id": 33,
+    "name": "seller",
+    "age": "12",
+    "role": "Seller",
+    "email": "kash@gmail.com",
+    "password": "12",
+    "phone": "8302987030"
+  },
+  {
+    "id": 34,
+    "name": "divya",
+    "age": "21",
+    "role": "Seller",
+    "email": "kash@gmail.com",
+    "password": "divya",
+    "phone": "1234567891"
+  },
+  {
+    "id": 35,
+    "name": "seller",
+    "age": "21",
+    "role": "Seller",
+    "email": "kash@gmail.com",
+    "password": "seller",
+    "phone": "8302987030"
+  },
+  {
+    "id": 36,
+    "name": "editor",
+    "age": "21",
+    "role": "Editor",
+    "email": "kash@gmail.com",
+    "password": "12",
+    "phone": "8302987030"
+  },
+  {
+    "id": 37,
+    "name": "customer",
+    "age": "21",
+    "role": "Customer",
+    "email": "papa@gmail.com",
+    "password": "12",
+    "phone": "8302987030"
+  },
+  {
+    "id": 38,
+    "name": "regi",
+    "age": "21",
+    "role": "Registered User",
+    "email": "reg@gmail.com",
+    "password": "123",
+    "phone": "8302987030"
+  },
+  {
+    "id": 39,
+    "name": "bb",
+    "age": "21",
+    "role": "Editor",
+    "email": "cs@gmail.com",
+    "password": "bb",
+    "phone": "8302987030"
+  },
+  {
+    "id": 40,
+    "name": "abhi",
+    "age": "12",
+    "role": "Registered User",
+    "email": "abhi@g.com",
+    "password": "abhi",
+    "phone": "8302987030"
+  },
+  {
+    "id": 42,
+    "name": "today",
+    "age": "21",
+    "role": "Admin",
+    "email": "today@gmail.com",
+    "password": "today",
+    "phone": "8302987030"
+  },
+  {
+    "id": 43,
+    "name": "support",
+    "age": "21",
+    "role": "Support",
+    "email": "support@g.com",
+    "password": "support",
+    "phone": "9876543210"
+  },
+  {
+    "id": 44,
+    "name": "bhrat",
+    "age": "21",
+    "role": "Registered User",
+    "email": "bhrat@gmail.com",
+    "password": "bhrat",
+    "phone": "1234567891"
+  }
+]

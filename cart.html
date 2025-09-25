@@ -1,0 +1,322 @@
+ <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Your Cart - Food Lover</title>
+    <link rel="icon" href="https://w7.pngwing.com/pngs/664/210/png-transparent-uber-eats-muncheez-delivery-online-food-ordering-food-delivery-food-logo-uber-eats-thumbnail.png">
+    <link rel="stylesheet" href="style.css" />
+
+
+    <style>
+        /* Global Styles */
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5;
+            color: #333;
+            background-image: url('https://static.vecteezy.com/system/resources/previews/037/245/808/non_2x/ai-generated-beautuful-fast-food-background-with-copy-space-free-photo.jpg');
+            background-repeat: no-repeat;
+            background-size: 100% auto;
+            
+        }
+
+        h1 {
+            text-align: center;
+            margin: 20px;
+            font-size: 2.5em;
+            color: #333;
+        }
+
+        .cart-container {
+            width: 80%;
+            max-width: 1200px;
+            margin: 20px auto;
+            background-color: #fff;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        .cart-summary {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 20px;
+            font-size: 1.2em;
+            font-weight: bold;
+        }
+
+        .btn {
+            padding: 10px 20px;
+            background-color: #28a745;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 4px;
+            transition: background-color 0.3s ease;
+        }
+
+        .btn:hover {
+            background-color: #218838;
+        }
+
+        /* Cart Item Styles */
+        .cart-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #ddd;
+            padding: 10px 0;
+        }
+
+        .cart-item .item-info {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    align-items: center;
+}
+
+
+        .cart-item:last-child {
+            border-bottom: none;
+        }
+
+        .item-name {
+            font-size: 1.1em;
+            font-weight: bold;
+            flex: 2;
+        
+        }
+
+        .item-price {
+            font-size: 1.1em;
+            color: #555;
+            flex: 1;
+           margin-left: -300px;
+            
+           
+        }
+
+        .remove-item {
+            background-color: #dc3545;
+            color: #fff;
+            padding: 5px 10px;
+            font-size: 0.9em;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+            margin-left: 8px;
+        }
+
+        .remove-item:hover {
+            background-color: #c82333;
+        }
+
+        .cart-empty {
+            text-align: center;
+            font-size: 1.2em;
+            color: #888;
+            padding: 20px;
+        }
+
+        .cart-empty img {
+            width: 100px;
+            margin-bottom: 20px;
+        }
+
+        .item-quantity input {
+        width: 10px; 
+        padding: 5px;
+        font-size: 1em;
+        text-align: center;
+        margin-right: 400px; 
+    }
+    
+
+    
+
+    </style>
+</head>
+
+<body>
+    <div class="cart-container">
+        <h1>Your Cart</h1>
+        <div id="cart-items"></div>
+        <div class="cart-summary">
+            <p><strong>Total: Rs. <span id="total-price">0.00</span></strong></p>
+            <a href="index.html" class="btn btn-menu">Order More</a>
+        </div>
+    </div>
+
+    <!-- <script>
+        // Load cart from local storage
+        function loadCart() {
+            const cart = JSON.parse(localStorage.getItem("cart")) || [];
+            const cartItemsContainer = document.getElementById("cart-items");
+            const totalPrice = document.getElementById("total-price");
+
+            const cartEmptyMessage = document.getElementById("cart-empty-message");
+            cartItemsContainer.innerHTML = '';  // Clear the container
+
+            let total = 0;
+           
+            cart.forEach(item => {
+                const itemDiv = document.createElement("div");
+                itemDiv.classList.add("cart-item");
+                itemDiv.innerHTML = `
+                <div class="item-name">${item.name}</div>
+                <div class="item-price">Rs. ${item.price}</div>
+                <input type="number" value="${item.quantity}" min="1" onchange="updateQuantity('${item.id}', this.value)">
+            </div>
+                    <button class="remove-item" onclick="removeItemFromCart('${item.id}')">Remove</button>
+                `;
+                cartItemsContainer.appendChild(itemDiv);
+                total += parseFloat(item.price) * item.quantity;
+            });
+
+            totalPrice.textContent = total.toFixed(2);
+        }
+
+        function updateQuantity(itemId, quantity) {
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+    // Find the item in the cart
+    const item = cart.find(item => item.id === itemId);
+
+    // Update the quantity of the item
+    item.quantity = parseInt(quantity);
+
+    // Update the total price for the item (price * quantity)
+    item.totalPrice = item.price * item.quantity;
+
+    // Save the updated cart back to local storage
+    localStorage.setItem("cart", JSON.stringify(cart));
+
+    // Reload the cart to reflect the changes
+    loadCart();
+}
+
+
+        // Remove item from cart
+        function removeItemFromCart(itemId) {
+            const confirmed = window.confirm("Are you sure you want to remove this item from your cart?");
+            if(confirmed){
+            let cart = JSON.parse(localStorage.getItem("cart")) || [];
+            cart = cart.filter(item => item.id !== itemId);
+            localStorage.setItem("cart", JSON.stringify(cart));
+            loadCart();  // Reload the cart
+        }
+    }
+
+
+   
+
+        // Call loadCart function on page load
+        window.onload = loadCart;
+    </script> -->
+
+
+
+    <script>
+        // Load cart from the server
+        function loadCart() {
+            fetch('http://localhost:3000/cart')
+                .then(response => response.json())
+                .then(cart => {
+                    const cartItemsContainer = document.getElementById("cart-items");
+                    const totalPrice = document.getElementById("total-price");
+    
+                    const cartEmptyMessage = document.getElementById("cart-empty-message");
+                    cartItemsContainer.innerHTML = '';  // Clear the container
+    
+                    let total = 0;
+                    if (cart.length === 0) {
+                        cartItemsContainer.innerHTML = '<p class="cart-empty">Your cart is empty.</p>';
+                        return;
+                    }
+    
+                    cart.forEach(item => {
+                        const itemDiv = document.createElement("div");
+                        itemDiv.classList.add("cart-item");
+                        itemDiv.innerHTML = `
+                            <div class="item-name">${item.name}</div>
+                            <div class="item-price">Rs. ${item.price}</div>
+                            <input type="number" value="${item.quantity}" min="1" onchange="updateQuantity('${item._id}', this.value)">
+                            <button class="remove-item" onclick="removeItemFromCart('${item._id}')">Remove</button>
+                        `;
+                        cartItemsContainer.appendChild(itemDiv);
+                        total += parseFloat(item.price) * item.quantity;
+                    });
+    
+                    totalPrice.textContent = total.toFixed(2);
+                })
+                .catch(error => {
+                    console.error('Error:', error);
+                    alert('Error loading cart data.');
+                });
+        
+            }
+             // Update quantity
+    function updateQuantity(itemId, newQuantity) {
+        fetch(`http://localhost:3000/cart/update/${itemId}`, {
+            method: 'PUT',
+            headers: {
+                'Content-Type': 'application/json',
+            },
+            body: JSON.stringify({ quantity: newQuantity })
+        })
+        // .then(response => response.json())
+
+        .then(response => {
+            if (!response.ok) {
+                throw new Error('Error updating quantity');
+            }
+            return response.json(); // parse the response as JSON
+        })
+
+
+        .then(data => {
+            if (data.message === 'Item updated successfully') {
+                alert('Quantity updated successfully!');
+                loadCart(); // Reload the cart with updated data
+            }
+            else {
+                alert('Failed to update item quantity');
+            }
+        })
+        .catch(err => console.log('Error updating quantity:', err));
+    }
+
+
+
+        // Remove item from cart 
+        function removeItemFromCart(itemId) {
+            const confirmed = window.confirm("Are you sure you want to remove this item from your cart?");
+            if(confirmed){
+                fetch(`http://localhost:3000/cart/${itemId}`, {
+                    method: 'DELETE'
+                })
+                .then(response => response.json())
+                .then(data => {
+                    loadCart();  // Reload the cart
+                })
+                .catch(error => {
+                    console.error('Error:', error);
+                });
+            }
+        }
+    
+        // Call loadCart function on page load
+        window.onload = loadCart;
+    </script>
+    
+</body>
+
+</html>
+
+
+
+ 
